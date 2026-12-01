@@ -179,7 +179,6 @@ CompPhys/
 │   │   │   ├── target_distribution.hpp
 │   │   │   ├── differentiable_target.hpp
 │   │   │   ├── gaussian_target.hpp
-│   │   │   └── finite_difference_target.hpp
 │   │   └── transition_proposal/
 │   │       ├── transition_proposal.hpp
 │   │       ├── gaussian_transition.hpp
@@ -618,7 +617,7 @@ Tests are located in the `tests/` directory and validate correctness of implemen
 
 ## Performance Considerations
 
-- Compiled with `-O3` optimization for production performance
+- Compiled with `-2` optimization for production performance
 - Matrix and vector operations use `std::span` and move semantics for memory efficiency
 - Iterative solvers support early convergence termination to avoid unnecessary computation
 - Trapezoidal rule uses adaptive refinement for efficient accuracy
